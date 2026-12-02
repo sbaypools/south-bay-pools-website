@@ -167,6 +167,7 @@
   .rev-card .stars{font-size:.85rem}
   .rev-card b{display:block;margin-top:12px;font-size:1.02rem}
   .rev-card span{color:#a9c6c9;font-size:.88rem}
+  .rev-card p{margin:12px 0 0;line-height:1.55;font-style:italic;color:#d8ecee}
   .reviews .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
 
   /* ---------- areas ---------- */
