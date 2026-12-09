@@ -128,6 +128,14 @@
   .svc .price{font-weight:900;color:var(--teal-dark);font-size:1.05rem}
   .svc .price small{font-weight:600;color:var(--muted);font-size:.8rem}
   .menu-note{margin-top:26px;background:var(--teal-pale);border-radius:10px;padding:18px 22px;color:var(--ink-2);font-size:.97rem;line-height:1.6}
+  /* ---------- FAQ (AEO/GEO, Dec 8 2026) ---------- */
+  .faq-list{display:grid;gap:12px;max-width:760px;margin-top:26px}
+  .faq-item{background:#fff;border:1px solid rgba(53,139,141,.25);border-radius:12px;padding:2px 20px}
+  .faq-item summary{cursor:pointer;font-weight:800;font-size:1.05rem;line-height:1.4;padding:16px 0;list-style:none}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:" +";float:right;color:var(--teal-dark);font-weight:900}
+  .faq-item[open] summary::after{content:" \2013"}
+  .faq-item p{margin:0 0 16px;line-height:1.65;color:var(--ink-2)}
   .menu-note b{color:var(--teal-dark)}
 
   /* ---------- CTA band ---------- */
@@ -293,3 +301,11 @@
   .sbp-pop-btn:hover{filter:brightness(.94)}
   .sbp-pop-card small{display:block;margin-top:14px;color:#7a8a91;font-size:.82rem}
   .sbp-pop-x{position:absolute;top:12px;right:14px;border:0;background:transparent;font-size:1.4rem;line-height:1;cursor:pointer;color:#5a6a72;padding:6px}
+  /* ---------- FAQ (AEO/GEO, Dec 8 2026) ---------- */
+  .faq-list{display:grid;gap:12px;max-width:760px;margin-top:26px}
+  .faq-item{background:#fff;border:1px solid rgba(53,139,141,.25);border-radius:12px;padding:2px 20px}
+  .faq-item summary{cursor:pointer;font-weight:800;font-size:1.05rem;line-height:1.4;padding:16px 0;list-style:none}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:" +";float:right;color:var(--teal-dark);font-weight:900}
+  .faq-item[open] summary::after{content:" 3"}
+  .faq-item p{margin:0 0 16px;line-height:1.65;color:var(--ink-2)}
