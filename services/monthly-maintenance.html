@@ -19,21 +19,55 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Residential Monthly Maintenance",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "South Bay Pools",
-    "telephone": "+13055402178",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Hialeah",
-      "addressRegion": "FL",
-      "addressCountry": "US"
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Residential Monthly Maintenance",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "South Bay Pools",
+        "telephone": "+13055402178",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hialeah",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        }
+      },
+      "areaServed": "Miami-Dade County, Florida",
+      "description": "Weekly cleaning, chemical balancing and equipment checks for home pools, billed monthly."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What\u2019s included in monthly pool maintenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weekly visits with skimming, brushing, vacuuming, chemical balancing, and filter and equipment checks \u2014 everything your pool needs to stay safe and swim-ready."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is monthly pool service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Monthly maintenance is $150\u2013$250 a month. Your final price depends on your pool\u2019s size and condition, and it\u2019s confirmed after we see the pool \u2014 estimates are always free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often do you come?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every week, every week of the month. Chemicals are tested and balanced on every visit, and filters and equipment are checked as we go."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": "Miami-Dade County, Florida",
-  "description": "Weekly cleaning, chemical balancing and equipment checks for home pools, billed monthly."
+  ]
 }
 </script></head>
 <body>
@@ -110,6 +144,26 @@
       </ul>
       <div class="menu-note" style="max-width:760px"><b>Honest pricing:</b> every price is a range, never a surprise. Your final price depends on your pool&rsquo;s size and condition, and it&rsquo;s confirmed after we see the pool — estimates are always free.</div>
       <p class="lead" style="margin-top:26px">Every job is done by our own local, family-run crew based in Hialeah — when you call, you talk to us, not a call center. We serve you in English or Spanish, whatever&rsquo;s easier for you.</p>
+    </div>
+  </section>
+  <section class="faq section" id="faq">
+    <div class="wrap">
+      <div class="rule"><span class="kicker">Common questions</span></div>
+      <h2 style="margin-top:16px">Questions about Monthly Maintenance</h2>
+      <div class="faq-list">
+      <details class="faq-item">
+        <summary>What’s included in monthly pool maintenance?</summary>
+        <p>Weekly visits with skimming, brushing, vacuuming, chemical balancing, and filter and equipment checks — everything your pool needs to stay safe and swim-ready.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How much is monthly pool service?</summary>
+        <p>Monthly maintenance is $150–$250 a month. Your final price depends on your pool’s size and condition, and it’s confirmed after we see the pool — estimates are always free.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How often do you come?</summary>
+        <p>Every week, every week of the month. Chemicals are tested and balanced on every visit, and filters and equipment are checked as we go.</p>
+      </details>
+      </div>
     </div>
   </section>
   <section class="menu section">

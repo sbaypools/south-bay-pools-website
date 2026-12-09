@@ -19,21 +19,63 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Back to Blue",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "South Bay Pools",
-    "telephone": "+13055402178",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Hialeah",
-      "addressRegion": "FL",
-      "addressCountry": "US"
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Back to Blue",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "South Bay Pools",
+        "telephone": "+13055402178",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hialeah",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        }
+      },
+      "areaServed": "Miami-Dade County, Florida",
+      "description": "Green-to-clean rescue for algae-filled pools, priced by how bad it is."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can a green pool be fixed without draining it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes \u2014 don\u2019t drain it and don\u2019t panic. Our Back to Blue service kills the algae, clears the water and rebalances the chemistry until it\u2019s crystal clear and safe to swim in again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does green pool cleanup cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Back to Blue costs $500\u2013$1,200, priced by severity \u2014 from light green to a full swamp. Your final price is confirmed after we see the pool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Back to Blue include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Algae treatment and debris removal, then the water is rebalanced until it\u2019s crystal clear and safe to swim in again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I keep my pool from turning green again?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask about a monthly plan \u2014 weekly cleaning and balancing keeps the water clear so it never turns green again."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": "Miami-Dade County, Florida",
-  "description": "Green-to-clean rescue for algae-filled pools, priced by how bad it is."
+  ]
 }
 </script></head>
 <body>
@@ -110,6 +152,30 @@
       </ul>
       <div class="menu-note" style="max-width:760px"><b>Honest pricing:</b> every price is a range, never a surprise. Your final price depends on your pool&rsquo;s size and condition, and it&rsquo;s confirmed after we see the pool — estimates are always free.</div>
       <p class="lead" style="margin-top:26px">Every job is done by our own local, family-run crew based in Hialeah — when you call, you talk to us, not a call center. We serve you in English or Spanish, whatever&rsquo;s easier for you.</p>
+    </div>
+  </section>
+  <section class="faq section" id="faq">
+    <div class="wrap">
+      <div class="rule"><span class="kicker">Common questions</span></div>
+      <h2 style="margin-top:16px">Questions about Back to Blue</h2>
+      <div class="faq-list">
+      <details class="faq-item">
+        <summary>Can a green pool be fixed without draining it?</summary>
+        <p>Yes — don’t drain it and don’t panic. Our Back to Blue service kills the algae, clears the water and rebalances the chemistry until it’s crystal clear and safe to swim in again.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How much does green pool cleanup cost?</summary>
+        <p>Back to Blue costs $500–$1,200, priced by severity — from light green to a full swamp. Your final price is confirmed after we see the pool.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What does Back to Blue include?</summary>
+        <p>Algae treatment and debris removal, then the water is rebalanced until it’s crystal clear and safe to swim in again.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I keep my pool from turning green again?</summary>
+        <p>Ask about a monthly plan — weekly cleaning and balancing keeps the water clear so it never turns green again.</p>
+      </details>
+      </div>
     </div>
   </section>
   <section class="menu section">
